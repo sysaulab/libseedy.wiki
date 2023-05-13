@@ -1,15 +1,6 @@
 # icmstat internal details
 
-* number means 32 bit
-* cycle means 2^32 numbers
-* cycles means data analyses counted in cycle ratio
-* possible means lowest the two:
-> 1. Quantity of numbers analyzed
-> 2. 2^32 
-* usage = ( unique numbers identified ) / possible
-
-This test observes a stream and identify every unique number.  Each cycle represent the opportunity to observe every number once.
-The test logs the result every second and report at various stages of completion.
+This Wiki Server as the current documentation of the project. At the moment only the internal details are documented. Over time the theoretical foundation should be explained and test results explained and published.
 
 ## Stage 0
 Goal	quantity analyzed >= 1 cycle 
