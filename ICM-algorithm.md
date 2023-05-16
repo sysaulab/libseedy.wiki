@@ -13,7 +13,6 @@ The ICM creates and maintains an unstable systems using software and multicore c
 > 1. Repeat 64 times (x)
 > > 1. Rotate input
 > > 2. Read input bit
-> > 3. Rotate entropy
-> > 4. Multiply primes[x][bit] with entropy
-> > 5. Add entropy with output
+> > 3. Multiply primes[x][bit] with entropy
+> > 4. Add entropy to output
 > 2. XOR entropy with output
